@@ -1,6 +1,6 @@
 Ask anyone born before 1970 what the “#” sign stands for and their response will probably be that it represents the number sign. And they’d be correct. This is what the sign initially was. However, today it has a completely different meaning. It has a completely different purpose and the reason for its popularity across the media can often be confusing for people who don’t quite understand the phenomenon.
 
-The rise of social media has seen multiple platforms emerge that all serve a distinct purpose. Instagram is one of those platforms that have become the premium photo sharing social media platform. `` which have become associated with the “#” sign. An Instagram hashtag is a single or multiple words that are meant to be represent what the post is about. 
+The rise of social media has seen multiple platforms emerge that all serve a distinct purpose. Instagram is one of those platforms that have become the premium photo sharing social media platform. <a href="https://www.oberlo.com/blog/best-instagram-hashtags-for-likes">Instagram hashtags</a> which have become associated with the “#” sign. An Instagram hashtag is a single or multiple words that are meant to be represent what the post is about. 
 
 The reason why these hashtags have become so important is because it makes it easier for Instagram’s matrix to organize and categorize content. It makes it easier for the site to make the relevant content be available to its users all the time. 
 
